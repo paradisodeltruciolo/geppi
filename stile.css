@@ -1,0 +1,19 @@
+@font-face { font-family: Fraunces; src: url(Fraunces.ttf); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Inter; src: url(Inter.ttf); font-weight: 100 900; font-display: swap; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #383E42; color: #E9E0D2;
+  font: 17px/1.65 Inter, system-ui, sans-serif;
+}
+main, footer { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+header { text-align: center; padding: 56px 24px 24px; }
+header img { width: 150px; height: auto; }
+h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 500; line-height: 1.2; }
+h1 { font-size: 2.2rem; margin: 24px 0 16px; }
+h2 { font-size: 1.35rem; margin: 40px 0 8px; }
+p, ul { margin: 0 0 16px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: #E9E0D2; text-underline-offset: 4px; text-decoration-color: #8A9977; }
+footer { margin-top: 56px; padding-top: 24px; padding-bottom: 48px; border-top: 1px solid #8A9977; font-size: .92rem; }
